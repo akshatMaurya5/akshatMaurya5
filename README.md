@@ -14,7 +14,8 @@ Welcome to my GitHub profile! I'm a passionate software engineer with a strong b
 ---
 
 ## 💼 Work Experience
-- **Software Engineer** @ Storefox AI (Aug 2024 - Present)
+- **Software Engineer** @ Visa (July 2025 - Present)
+- **Software Engineer** @ Storefox AI (Aug 2024 - June 2025)
 - **Blockchain Research & Developer Intern** @ Samaritan AI (Jan 2024 - May 2024)
 - **Full Stack MERN Developer** @ Excellence Technologies (May 2023 - July 2023)
 
